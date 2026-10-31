@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alpha | Skills</title>
+    <meta name="description" content="All skills of Ahed Ali - AI & Full-Stack Software Engineer">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-DB7VDT06XY"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-DB7VDT06XY');
+    </script>
+    <style>
+        .skills-hero {
+            padding: 56px 80px 24px;
+            text-align: center;
+        }
+        .skills-hero h1 {
+            font-family: var(--font-display);
+            font-size: 42px;
+            font-weight: 900;
+            color: var(--text-bright);
+            letter-spacing: 3px;
+            margin-bottom: 12px;
+            text-shadow: 0 0 40px rgba(77,136,255,0.3);
+        }
+        .skills-hero p {
+            font-family: var(--font-mono);
+            font-size: 15px;
+            color: var(--text-dim);
+            letter-spacing: 1px;
+        }
+        .skills-page {
+            padding: 10px 80px 60px;
+            text-align: center;
+        }
+        .skills-page .skill-circles { max-width: 1140px; }
+        .back-link { margin-left: 80px; }
+
+        @media (max-width: 900px) {
+            .skills-hero { padding: 36px 24px 18px; }
+            .skills-hero h1 { font-size: 28px; }
+            .skills-page { padding: 8px 24px 40px; }
+            .back-link { margin: 0 0 30px 24px; }
+        }
+        @media (max-width: 520px) {
+            .skills-hero { padding: 28px 16px 14px; }
+            .skills-hero h1 { font-size: 22px; letter-spacing: 1.4px; }
+            .skills-hero p { font-size: 12.5px; letter-spacing: 0.4px; }
+            .skills-page { padding: 6px 16px 34px; }
+            .back-link { margin-left: 16px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="scanlines"></div>
+<div class="noise"></div>
+<canvas id="grid-canvas"></canvas>
+
+<header>
+    <a href="index.html" class="logo" style="text-decoration:none">
+        <span class="logo-bracket">[</span>ALPHA<span class="logo-bracket">]</span>
+    </a>
+    <nav>
+        <a href="index.html">HOME</a>
+        <a href="skills.html" style="color:var(--neon-blue);border-color:rgba(77,138,255,0.3);text-shadow:0 0 10px rgba(77,138,255,0.6)">SKILLS</a>
+        <a href="projects.html">PROJECTS</a>
+        <a href="index.html#contact">CONTACT</a>
+    </nav>
+    <div class="header-status">
+        <span class="status-dot"></span>
+        <span class="status-text">ONLINE</span>
+    </div>
+</header>
+
+<section class="skills-hero">
+    <h1 class="glitch" data-text="SKILL_MATRIX">SKILL_MATRIX</h1>
+    <p>// FULL STACK — AI, AUTOMATION &amp; BACKEND SYSTEMS</p>
+</section>
+
+<section class="skills-page">
+    <div class="section-header">
+        <div class="section-line"></div>
+        <h2><span class="neon-blue">&gt;&gt;</span> COMPLETE_SKILL_SET</h2>
+        <div class="section-line"></div>
+    </div>
+
+    <div class="skill-count-bar" id="skill-count">LOADING...</div>
+
+    <div class="skill-circles" id="all-skill-circles">
+        <a class="skill-circle" href="#python"><span>Python</span></a>
+        <a class="skill-circle" href="#javascript"><span>JavaScript</span></a>
+        <a class="skill-circle" href="#php"><span>PHP</span></a>
+        <a class="skill-circle" href="#c"><span>C#</span></a>
+        <a class="skill-circle" href="#sql"><span>SQL</span></a>
+        <a class="skill-circle" href="#next-js"><span>Next.js</span></a>
+        <a class="skill-circle" href="#react"><span>React</span></a>
+        <a class="skill-circle" href="#html"><span>HTML</span></a>
+        <a class="skill-circle" href="#tailwind-css"><span>Tailwind CSS</span></a>
+        <a class="skill-circle" href="#flask"><span>Flask</span></a>
+        <a class="skill-circle" href="#rest-apis"><span>REST APIs</span></a>
+        <a class="skill-circle" href="#websockets"><span>WebSockets</span></a>
+        <a class="skill-circle" href="#postgresql"><span>PostgreSQL</span></a>
+        <a class="skill-circle" href="#mongodb"><span>MongoDB</span></a>
+        <a class="skill-circle" href="#mysql"><span>MySQL</span></a>
+        <a class="skill-circle" href="#firebase"><span>Firebase</span></a>
+        <a class="skill-circle" href="#ai-agents"><span>AI Agents</span></a>
+        <a class="skill-circle" href="#agentic-workflows"><span>Agentic Workflows</span></a>
+        <a class="skill-circle" href="#llm-integration"><span>LLM Integration</span></a>
+        <a class="skill-circle" href="#rag"><span>RAG</span></a>
+        <a class="skill-circle" href="#prompt-engineering"><span>Prompt Engineering</span></a>
+        <a class="skill-circle" href="#ai-chatbots"><span>AI Chatbots</span></a>
+        <a class="skill-circle" href="#ai-automation"><span>AI Automation</span></a>
+        <a class="skill-circle" href="#machine-learning"><span>Machine Learning</span></a>
+        <a class="skill-circle" href="#cybersecurity"><span>Cybersecurity</span></a>
+        <a class="skill-circle" href="#openai"><span>OpenAI</span></a>
+        <a class="skill-circle" href="#google-gemini"><span>Google Gemini</span></a>
+        <a class="skill-circle" href="#nvidia-nim"><span>NVIDIA NIM</span></a>
+        <a class="skill-circle" href="#open-router"><span>Open Router</span></a>
+        <a class="skill-circle" href="#git"><span>Git</span></a>
+        <a class="skill-circle" href="#github"><span>GitHub</span></a>
+        <a class="skill-circle" href="#docker"><span>Docker</span></a>
+        <a class="skill-circle" href="#selenium"><span>Selenium</span></a>
+        <a class="skill-circle" href="#web-scraping"><span>Web Scraping</span></a>
+        <a class="skill-circle" href="#firefox-extensions"><span>Firefox Extensions</span></a>
+    </div>
+</section>
+
+<a href="index.html" class="back-link">&lt;&lt; BACK TO HOME</a>
+
+<footer>
+    <div class="footer-inner">
+        <span class="neon-blue">[</span> &copy; 2026 ALPHA &mdash; ALL RIGHTS RESERVED <span class="neon-blue">]</span>
+    </div>
+</footer>
+
+<script>
+// ===== Canvas =====
+const canvas = document.getElementById('grid-canvas');
+const ctx = canvas.getContext('2d');
+let W, H, gridImg = null;
+
+function resizeCanvas() {
+    W = canvas.width = window.innerWidth;
+    H = canvas.height = window.innerHeight;
+    cacheGrid();
+}
+function cacheGrid() {
+    const off = document.createElement('canvas');
+    off.width = W; off.height = H;
+    const oc = off.getContext('2d');
+    oc.strokeStyle = 'rgba(100,120,255,0.045)';
+    oc.lineWidth = 1;
+    const s = 60;
+    for (let x = 0; x <= W; x += s) { oc.beginPath(); oc.moveTo(x,0); oc.lineTo(x,H); oc.stroke(); }
+    for (let y = 0; y <= H; y += s) { oc.beginPath(); oc.moveTo(0,y); oc.lineTo(W,y); oc.stroke(); }
+    gridImg = off;
+}
+resizeCanvas();
+window.addEventListener('resize', resizeCanvas);
+
+const particles = Array.from({ length: 25 }, () => ({
+    x: Math.random() * (W||1200), y: Math.random() * (H||800),
+    vx: (Math.random() - 0.5) * 0.3, vy: (Math.random() - 0.5) * 0.3,
+    r: Math.random() * 1.5 + 0.3, alpha: Math.random() * 0.3 + 0.1,
+    color: Math.random() < 0.6 ? '77,138,255' : '155,93,229'
+}));
+
+let frameCount = 0;
+function animate() {
+    frameCount++;
+    ctx.clearRect(0, 0, W, H);
+    if (gridImg) ctx.drawImage(gridImg, 0, 0);
+    if (frameCount % 2 === 0) {
+        particles.forEach(p => {
+            p.x += p.vx; p.y += p.vy;
+            if (p.x < 0) p.x = W; if (p.x > W) p.x = 0;
+            if (p.y < 0) p.y = H; if (p.y > H) p.y = 0;
+        });
+    }
+    particles.forEach(p => {
+        ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI*2);
+        ctx.fillStyle = 'rgba(' + p.color + ',' + p.alpha + ')';
+        ctx.fill();
+    });
+    if (frameCount % 3 === 0) {
+        for (let i = 0; i < particles.length; i++) {
+            for (let j = i+1; j < particles.length; j++) {
+                const dx = particles[i].x-particles[j].x, dy = particles[i].y-particles[j].y;
+                const distSq = dx*dx+dy*dy;
+                if (distSq < 10000) {
+                    const dist = Math.sqrt(distSq);
+                    ctx.beginPath(); ctx.moveTo(particles[i].x,particles[i].y); ctx.lineTo(particles[j].x,particles[j].y);
+                    ctx.strokeStyle = 'rgba(77,138,255,' + (0.08*(1-dist/100)) + ')'; ctx.lineWidth = 0.5; ctx.stroke();
+                }
+            }
+        }
+    }
+    requestAnimationFrame(animate);
+}
+animate();
+
+// ===== Skill circles =====
+function skillSlug(name) {
+    return String(name).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+}
+
+function markTargetSkill() {
+    const slug = decodeURIComponent(location.hash.replace(/^#/, ''));
+    document.querySelectorAll('.skill-circle.is-target').forEach(el => el.classList.remove('is-target'));
+    if (!slug) return;
+    const target = document.querySelector('.skill-circle[href="#' + slug + '"]')
+        || Array.from(document.querySelectorAll('.skill-circle')).find(el => skillSlug(el.textContent) === slug);
+    if (!target) return;
+    target.classList.add('is-target');
+    target.scrollIntoView({ block: 'center', behavior: 'smooth' });
+}
+
+function renderSkills(skills) {
+    const wrap = document.getElementById('all-skill-circles');
+    if (!wrap || !skills.length) return;
+    wrap.replaceChildren(...skills.map((skill, i) => {
+        const link = document.createElement('a');
+        link.className = 'skill-circle';
+        link.href = '#' + skillSlug(skill);
+        link.style.animationDelay = (i * 0.03).toFixed(2) + 's';
+        const label = document.createElement('span');
+        label.textContent = skill;
+        link.appendChild(label);
+        return link;
+    }));
+    const count = document.getElementById('skill-count');
+    if (count) count.textContent = skills.length + ' SKILLS LOADED // CLICK ANY TO HIGHLIGHT';
+    markTargetSkill();
+}
+
+const circles = document.getElementById('all-skill-circles');
+if (circles) {
+    circles.addEventListener('click', (event) => {
+        const link = event.target.closest('.skill-circle');
+        if (!link) return;
+        event.preventDefault();
+        history.replaceState(null, '', link.getAttribute('href'));
+        markTargetSkill();
+    });
+}
+window.addEventListener('hashchange', markTargetSkill);
+
+const countEl = document.getElementById('skill-count');
+if (countEl) countEl.textContent = document.querySelectorAll('.skill-circle').length + ' SKILLS LOADED // CLICK ANY TO HIGHLIGHT';
+markTargetSkill();
+</script>
+
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import { getFirestore, getDoc, doc } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+
+const firebaseConfig = {
+    apiKey: "AIzaSyCJVhjN4M-EDtZ-e5x2PpzLSAl5bUd_pSs",
+    authDomain: "alpha-portfolio-e0daf.firebaseapp.com",
+    projectId: "alpha-portfolio-e0daf",
+    storageBucket: "alpha-portfolio-e0daf.firebasestorage.app",
+    messagingSenderId: "372148571408",
+    appId: "1:372148571408:web:2649567f16d2a6d40fa995"
+};
+
+const app = initializeApp(firebaseConfig);
+const db  = getFirestore(app);
+
+try {
+    const snap = await getDoc(doc(db, 'siteContent', 'homepage'));
+    if (snap.exists()) {
+        const data = snap.data();
+        const skills = Array.isArray(data.skills)
+            ? data.skills.filter(s => typeof s === 'string').map(s => s.trim()).filter(Boolean)
+            : [];
+        if (skills.length) renderSkills(skills);
+    }
+} catch (e) {
+    console.warn('Skills load failed:', e.message);
+}
+</script>
+</body>
+</html>

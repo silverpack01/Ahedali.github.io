@@ -33,6 +33,7 @@
     </div>
     <nav>
         <a href="#hero">HOME</a>
+        <a href="skills.html">SKILLS</a>
         <a href="projects.html">PROJECTS</a>
         <a href="#contact">CONTACT</a>
     </nav>
@@ -44,13 +45,13 @@
 
 <section class="hero" id="hero">
     <div class="hero-text">
-        <h1 class="glitch" data-text="Ahed Ali">Ahed Ali</h1>
-        <h4 class="hero-role">AI &amp; Full-Stack Software Engineer</h4>
-        <p>AI &amp; Full-Stack Software Engineer experienced in building AI-powered applications, automation systems, real-time web applications, and backend services. Hands-on experience with Python, JavaScript, Next.js, React, Flask, REST APIs, WebSockets, databases, and LLM integrations.</p>
+        <h1 class="glitch" id="hero-name" data-text="Ahed Ali">Ahed Ali</h1>
+        <h4 class="hero-role" id="hero-role">AI &amp; Full-Stack Software Engineer</h4>
+        <p id="hero-description">AI &amp; Full-Stack Software Engineer experienced in building AI-powered applications, automation systems, real-time web applications, and backend services.</p>
         <!-- <p>Skilled in designing and integrating AI-driven systems like chatbots, gesture-based control solutions, and multi-module automation platforms.</p> -->
         <div class="hero-buttons">
-            <a href="projects.html" class="btn-primary">VIEW PROJECTS</a>
-            <a href="https://github.com/silverpack01" target="_blank" class="btn-outline">GITHUB</a>
+            <a href="projects.html" class="btn-primary" id="hero-projects-link">VIEW PROJECTS</a>
+            <a href="https://github.com/silverpack01" target="_blank" rel="noopener" class="btn-outline" id="hero-github-link">GITHUB</a>
         </div>
     </div>
     <div class="hero-image">
@@ -62,9 +63,20 @@
             <img src="Ahed.jpg" alt="Ahed Ali" width="300" height="370" decoding="async">
             <div class="image-scanline"></div>
         </div>
+        <div class="hero-social">
+            <a href="https://instagram.com/ahed_746" target="_blank" rel="noopener" class="social-link insta" aria-label="Instagram" title="Instagram">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="https://github.com/silverpack01" target="_blank" rel="noopener" class="social-link github" aria-label="GitHub" title="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.73.5.99 5.24.99 11.5c0 4.86 3.15 8.98 7.52 10.44.55.1.75-.24.75-.53 0-.26-.01-1.12-.02-2.03-3.06.67-3.71-1.3-3.71-1.3-.5-1.27-1.22-1.61-1.22-1.61-.99-.68.08-.67.08-.67 1.1.08 1.68 1.13 1.68 1.13.98 1.68 2.57 1.2 3.2.92.1-.71.38-1.2.69-1.48-2.44-.28-5.01-1.22-5.01-5.44 0-1.2.43-2.18 1.13-2.95-.11-.28-.49-1.4.11-2.92 0 0 .92-.3 3.02 1.13a10.5 10.5 0 0 1 5.5 0c2.1-1.43 3.02-1.13 3.02-1.13.6 1.52.22 2.64.11 2.92.7.77 1.13 1.75 1.13 2.95 0 4.23-2.58 5.16-5.03 5.43.39.34.74 1.01.74 2.04 0 1.47-.01 2.66-.01 3.02 0 .29.2.64.76.53A10.99 10.99 0 0 0 23.01 11.5C23.01 5.24 18.27.5 12 .5z"/></svg>
+            </a>
+            <a href="https://wa.me/923127194791" target="_blank" rel="noopener" class="social-link whatsapp" aria-label="WhatsApp" title="WhatsApp">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.13.3-.35.44-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.06 2.87 1.21 3.07.15.2 2.09 3.2 5.08 4.48.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.05 21.7a9.7 9.7 0 0 1-4.95-1.35l-.35-.21-3.67.96.98-3.58-.23-.37a9.66 9.66 0 0 1-1.48-5.15c0-5.34 4.35-9.68 9.7-9.68 2.59 0 5.02 1.01 6.85 2.84a9.62 9.62 0 0 1 2.84 6.85c0 5.34-4.35 9.69-9.69 9.69zm8.25-17.94A11.6 11.6 0 0 0 12.05.5C5.6.5.36 5.74.36 12.18c0 2.06.54 4.07 1.56 5.84L.26 24l6.12-1.6a11.64 11.64 0 0 0 5.67 1.44h.01c6.44 0 11.68-5.24 11.69-11.68 0-3.12-1.22-6.05-3.43-8.26z"/></svg>
+            </a>
+        </div>
         <div class="hero-data-panel">
-            <div class="data-row"><span>NAME</span><span>Ahed Ali</span></div>
-            <div class="data-row"><span>ROLE</span><span>Full-Stack AI Dev</span></div>
+            <div class="data-row"><span>NAME</span><span id="hero-panel-name">Ahed Ali</span></div>
+            <div class="data-row"><span>ROLE</span><span id="hero-panel-role">Full-Stack AI Dev</span></div>
             <div class="data-row"><span>STATUS</span><span class="green">ACTIVE</span></div>
         </div>
     </div>
@@ -77,45 +89,37 @@
         <div class="section-line"></div>
     </div>
 
-    <div class="skill-list">
-        <span>Python</span><span>JavaScript</span><span>PHP</span>
-        <span>C#</span><span>SQL</span><span>Next.js</span>
-        <span>React</span><span>HTML</span><span>Tailwind CSS</span>
-        <span>Flask</span><span>REST APIs</span><span>WebSockets</span>
-        <span>PostgreSQL</span><span>MongoDB</span><span>MySQL</span>
-        <span>Firebase</span><span>AI Agents</span><span>Agentic Workflows</span>
-        <span>LLM Integration</span><span>RAG</span><span>Prompt Engineering</span>
-        <span>AI Chatbots</span><span>AI Automation</span><span>Machine Learning</span>
-        <span>Cybersecurity</span><span>OpenAI</span><span>Google Gemini</span>
-        <span>NVIDIA NIM</span><span>Open Router</span><span>Git</span>
-        <span>GitHub</span><span>Docker</span><span>Selenium</span>
-        <span>Web Scraping</span><span>Firefox Extensions</span>
+    <div class="skill-circles" id="home-skill-circles">
+        <a class="skill-circle" href="skills.html#python"><span>Python</span></a>
+        <a class="skill-circle" href="skills.html#javascript"><span>JavaScript</span></a>
+        <a class="skill-circle" href="skills.html#c"><span>C#</span></a>
+        <a class="skill-circle" href="skills.html#next-js"><span>Next.js</span></a>
+        <a class="skill-circle" href="skills.html#flask"><span>Flask</span></a>
+        <a class="skill-circle" href="skills.html#postgresql"><span>PostgreSQL</span></a>
+        <a class="skill-circle" href="skills.html#ai-agents"><span>AI Agents</span></a>
+        <a class="skill-circle" href="skills.html#llm-integration"><span>LLM Integration</span></a>
+        <a class="skill-circle" href="skills.html#rag"><span>RAG</span></a>
+        <a class="skill-circle" href="skills.html#docker"><span>Docker</span></a>
+        <a class="skill-circle skill-circle--more" id="skill-more-btn" href="skills.html">
+            <span>READ<br>MORE &rarr;</span>
+        </a>
     </div>
 
-    <div class="section-header" style="margin-top:70px;">
+    <div class="section-header" style="margin-top:25px;margin-bottom:25px;">
         <div class="section-line"></div>
         <h2><span class="neon-blue">&gt;&gt;</span> PROJECT_DATABASE</h2>
         <div class="section-line"></div>
     </div>
 
-    <div class="category-label ai-label">[ AI_PROJECTS ]</div>
-    <div class="project-grid" id="grid-AI">
+    <nav class="project-nav" id="project-nav" aria-label="Filter projects by category">
+        <button type="button" class="project-nav-btn active" data-filter="AI" aria-pressed="true">AI</button>
+        <button type="button" class="project-nav-btn" data-filter="AUTO" aria-pressed="false">AUTOMATION</button>
+        <button type="button" class="project-nav-btn" data-filter="SEC" aria-pressed="false">CYBERSECURITY</button>
+        <button type="button" class="project-nav-btn" data-filter="WEB" aria-pressed="false">WEB &amp; EXTENSIONS</button>
+    </nav>
 
-    </div>
-
-    <div class="category-label auto-label">[ AUTOMATION_PROJECTS ]</div>
-    <div class="project-grid" id="grid-AUTO">
-        
-    </div>
-
-    <div class="category-label cyber-label">[ CYBERSECURITY_PROJECTS ]</div>
-    <div class="project-grid" id="grid-SEC">
-        
-    </div>
-
-    <div class="category-label web-label">[ WEB_&amp;_EXTENSIONS ]</div>
-    <div class="project-grid" id="grid-WEB">
-       
+    <div class="project-grid" id="project-grid">
+        <div class="project-empty">FETCHING PROJECTS...</div>
     </div>
 </section>
 
@@ -125,13 +129,16 @@
         <h2><span class="neon-blue">&gt;&gt;</span> ABOUT.SYS</h2>
         <div class="section-line"></div>
     </div>
-    <div class="about-content">
-        <p><span class="neon-blue">// </span>Computer Science undergraduate at the University of Sialkot (2022&ndash;2026). AI &amp; Full-Stack Software Engineer experienced in building AI-powered applications, automation systems, real-time web applications, and backend services. Started freelancing in Feb 2024 &mdash; shipping real tools for real clients while still in university.</p>
+    <div class="about-content is-collapsed" id="about-content">
+        <p><span class="neon-blue">// </span>Computer Science graduate from the University of Sialkot (2022&ndash;2026). AI &amp; Full-Stack Software Engineer experienced in building AI-powered applications, automation systems, real-time web applications, and backend services. Freelancing since Feb 2024 &mdash; shipping real tools for real clients.</p>
         <p><span class="neon-blue">// </span>Built practical systems including AI automation bots, remote PC control, multi-agent applications, automated content-generation pipelines, and B2B platforms. Designed and delivered projects like One Forge, Trendify, AI WhatsApp Auto-Bot, and Mobile Remote Desktop Control.</p>
         <p><span class="neon-blue">// </span>Fluent in Python, JavaScript, PHP, C#, and SQL. Comfortable across the stack &mdash; Next.js, React, Flask, REST APIs, WebSockets, PostgreSQL, MongoDB, MySQL, Firebase, Docker, and LLM integrations. If a problem can be automated, it will be.</p>
         <p><span class="neon-blue">// </span>AI isn't just a category on the resume &mdash; it's the core. From agentic workflows and RAG pipelines to OpenAI, Google Gemini, and NVIDIA NIM integrations, every system is built with AI at its center. Prompt engineering, AI chatbots, and multi-agent orchestration are second nature.</p>
         <p><span class="neon-blue">// </span>Driven by one principle &mdash; code should not just run, it should think. Currently open to freelance projects, collaborations, and opportunities where AI meets real-world impact.</p>
     </div>
+    <button type="button" class="about-more-btn" id="about-more-btn" aria-expanded="false" aria-controls="about-content">
+        <span class="about-more-label">READ MORE</span> <span class="about-more-icon" aria-hidden="true">&darr;</span>
+    </button>
 </section>
 
 <section class="contact" id="contact">
@@ -233,7 +240,18 @@ const beams = Array.from({ length: 2 }, (_, i) => ({
 }));
 
 let frameCount = 0;
-function animate() {
+let animationFrameId = null;
+let lastFrameTime = 0;
+function animate(timestamp = 0) {
+    if (document.hidden) {
+        animationFrameId = null;
+        return;
+    }
+
+    animationFrameId = requestAnimationFrame(animate);
+    if (timestamp - lastFrameTime < 1000 / 30) return;
+    lastFrameTime = timestamp;
+
     frameCount++;
     ctx.clearRect(0, 0, W, H);
     if (gridImg) ctx.drawImage(gridImg, 0, 0);
@@ -280,18 +298,73 @@ function animate() {
             }
         }
     }
-    requestAnimationFrame(animate);
 }
-animate();
+function startCanvasAnimation() {
+    if (!animationFrameId && !document.hidden) {
+        lastFrameTime = 0;
+        animationFrameId = requestAnimationFrame(animate);
+    }
+}
+
+document.addEventListener('visibilitychange', () => {
+    if (document.hidden && animationFrameId) {
+        cancelAnimationFrame(animationFrameId);
+        animationFrameId = null;
+    } else {
+        startCanvasAnimation();
+    }
+});
+startCanvasAnimation();
 
 // ===== Typewriter =====
-const typeSequence = [
-    { el: document.querySelector('.hero-role'),         text: 'AI & Full-Stack Software Engineer', speed: 55 },
-    { el: document.querySelectorAll('.hero-text p')[0], text: 'AI & Full-Stack Software Engineer experienced in building AI-powered applications, automation systems, real-time web applications, and backend services.', speed: 18 },
-    { el: document.querySelectorAll('.hero-text p')[1], text: 'Hands-on experience with Python, JavaScript, Next.js, React, Flask, REST APIs, WebSockets, databases, and LLM integrations.', speed: 18 },
-];
-
 const glitchEl = document.querySelector('.glitch');
+let heroDescriptionText = '';
+
+function reserveHeroDescriptionHeight() {
+    const description = document.getElementById('hero-description');
+    if (!description || !heroDescriptionText) return;
+    const current = description.textContent;
+    description.style.minHeight = '';
+    description.textContent = heroDescriptionText;
+    const reserved = description.offsetHeight;
+    description.textContent = current;
+    description.style.minHeight = reserved + 'px';
+}
+
+function typeHeroDescription(text) {
+    const description = document.getElementById('hero-description');
+    if (!description || !text) return;
+
+    heroDescriptionText = text;
+
+    // Reserve the full height first so typing never shifts the hero layout
+    const current = description.textContent;
+    description.style.minHeight = '';
+    description.textContent = text;
+    const reserved = description.offsetHeight;
+    description.textContent = current;
+    description.style.minHeight = reserved + 'px';
+
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduceMotion) {
+        description.textContent = text;
+        return;
+    }
+
+    let index = 0;
+    description.textContent = '';
+    description.style.borderRight = '2px solid var(--neon-blue)';
+    const interval = setInterval(() => {
+        index = Math.min(index + 3, text.length);
+        description.textContent = text.slice(0, index);
+        if (index >= text.length) {
+            clearInterval(interval);
+            description.style.borderRight = 'none';
+        }
+    }, 24);
+}
+
+window.addEventListener('resize', reserveHeroDescriptionHeight);
 
 function triggerGlitch() {
     if (!glitchEl) return;
@@ -299,59 +372,9 @@ function triggerGlitch() {
     setTimeout(() => glitchEl.classList.remove('glitch-active'), 550);
 }
 
-function typeEl(el, text, speed) {
-    return new Promise(resolve => {
-        el.textContent = ''; el.style.opacity = '1'; el.style.borderRight = '2px solid var(--neon-blue)';
-        let i = 0;
-        const interval = setInterval(() => {
-            el.textContent += text.charAt(i); i++;
-            if (i % 8 === 0) triggerGlitch();
-            if (i >= text.length) { clearInterval(interval); setTimeout(() => { el.style.borderRight = 'none'; resolve(); }, 500); }
-        }, speed);
-    });
-}
-
-function eraseEl(el) {
-    return new Promise(resolve => {
-        el.style.borderRight = '2px solid var(--neon-purple)';
-        const interval = setInterval(() => {
-            el.textContent = el.textContent.slice(0, -1);
-            if (Math.random() < 0.15) triggerGlitch();
-            if (el.textContent.length === 0) { clearInterval(interval); el.style.borderRight = 'none'; resolve(); }
-        }, 14);
-    });
-}
-
-function pause(ms) { return new Promise(r => setTimeout(r, ms)); }
-
-async function runTypewriterLoop() {
-    await pause(800);
-    while (true) {
-        for (let i = 0; i < typeSequence.length; i++) {
-            const { el, text, speed } = typeSequence[i];
-            if (!el) continue;
-            await typeEl(el, text, speed);
-            await pause(i === typeSequence.length - 1 ? 3000 : 300);
-        }
-        for (let i = typeSequence.length - 1; i >= 0; i--) {
-            const { el } = typeSequence[i];
-            if (!el) continue;
-            await eraseEl(el);
-            await pause(120);
-        }
-        await pause(600);
-    }
-}
-
-typeSequence.forEach(t => { if (t.el) { t.el.textContent = ''; t.el.style.opacity = '1'; } });
-runTypewriterLoop();
-
-function fireAutoGlitch() {
-    triggerGlitch();
-    if (Math.random() < 0.45) setTimeout(triggerGlitch, 120);
-    setTimeout(fireAutoGlitch, 1500 + Math.random() * 2500);
-}
-setTimeout(fireAutoGlitch, 2000);
+setInterval(() => {
+    if (!document.hidden) triggerGlitch();
+}, 5000);
 
 function applyHoverGlitch(el) {
     el.addEventListener('mouseenter', () => {
@@ -362,18 +385,8 @@ function applyHoverGlitch(el) {
 
 document.querySelectorAll(
     'nav a, .btn-primary, .btn-outline, .btn-secondary, .skill-list span, ' +
-    '.service-box h3, .contact-card, .category-label, .logo, .submit-btn'
+    '.service-box h3, .contact-card, .category-label, .logo, .submit-btn, .project-nav-btn'
 ).forEach(applyHoverGlitch);
-
-const cardTitles = Array.from(document.querySelectorAll('.service-box h3'));
-function fireCardGlitch() {
-    if (!cardTitles.length) return;
-    const t = cardTitles[Math.floor(Math.random() * cardTitles.length)];
-    t.classList.add('text-glitch');
-    setTimeout(() => t.classList.remove('text-glitch'), 400);
-    setTimeout(fireCardGlitch, 900 + Math.random() * 1800);
-}
-setTimeout(fireCardGlitch, 3000);
 
 const cardObserver = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
@@ -434,6 +447,19 @@ function handleSubmit(e) {
         setTimeout(() => { btn.querySelector('span').textContent = 'TRANSMIT MESSAGE'; btn.style.borderColor = ''; btn.style.color = ''; btn.disabled = false; }, 3000);
     });
 }
+
+// About: READ MORE / READ LESS toggle (extra paragraphs collapse on mobile)
+const aboutContent = document.getElementById('about-content');
+const aboutMoreBtn = document.getElementById('about-more-btn');
+if (aboutContent && aboutMoreBtn) {
+    aboutMoreBtn.addEventListener('click', () => {
+        const open = aboutContent.classList.toggle('is-open');
+        aboutContent.classList.toggle('is-collapsed', !open);
+        aboutMoreBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        aboutMoreBtn.querySelector('.about-more-label').textContent = open ? 'READ LESS' : 'READ MORE';
+        aboutMoreBtn.querySelector('.about-more-icon').textContent = open ? '↑' : '↓';
+    });
+}
 </script>
 
 <!-- Firebase: load projects lazily after page interactive -->
@@ -443,7 +469,7 @@ function initFirebase() {
     s.type = 'module';
     s.textContent = `
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
-import { getFirestore, collection, getDocs, query, orderBy } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+import { getFirestore, collection, getDocs, query, orderBy, getDoc, doc } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 
 const firebaseConfig = {
     apiKey: "AIzaSyCJVhjN4M-EDtZ-e5x2PpzLSAl5bUd_pSs",
@@ -457,6 +483,89 @@ const firebaseConfig = {
 const app = initializeApp(firebaseConfig);
 const db  = getFirestore(app);
 
+function skillSlug(name) {
+    return String(name).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+}
+
+function renderHomeSkillCircles(skills) {
+    const wrap = document.getElementById('home-skill-circles');
+    if (!wrap || !skills.length) return;
+    const moreBtn = document.getElementById('skill-more-btn');
+    wrap.replaceChildren(...skills.map((skill, i) => {
+        const link = document.createElement('a');
+        link.className = 'skill-circle';
+        link.href = 'skills.html#' + skillSlug(skill);
+        link.style.animationDelay = (i * 0.06).toFixed(2) + 's';
+        const label = document.createElement('span');
+        label.textContent = skill;
+        link.appendChild(label);
+        return link;
+    }));
+    if (moreBtn) wrap.appendChild(moreBtn);
+}
+
+function applyHomepageContent(content) {
+    const heroName = typeof content.heroName === 'string' ? content.heroName : 'Ahed Ali';
+    const heroRole = typeof content.heroRole === 'string' ? content.heroRole : 'AI & Full-Stack Software Engineer';
+    const panelRole = typeof content.panelRole === 'string' ? content.panelRole : 'Full-Stack AI Dev';
+    const heroDescription = typeof content.heroDescription === 'string'
+        ? content.heroDescription
+        : 'AI & Full-Stack Software Engineer experienced in building AI-powered applications, automation systems, real-time web applications, and backend services. Hands-on experience with Python, JavaScript, Next.js, React, Flask, REST APIs, WebSockets, databases, and LLM integrations.';
+    const projectsButtonLabel = typeof content.projectsButtonLabel === 'string' ? content.projectsButtonLabel : 'VIEW PROJECTS';
+    const githubButtonLabel = typeof content.githubButtonLabel === 'string' ? content.githubButtonLabel : 'GITHUB';
+    const projectsButtonUrl = typeof content.projectsButtonUrl === 'string' ? content.projectsButtonUrl : 'projects.html';
+    const githubButtonUrl = typeof content.githubButtonUrl === 'string' ? content.githubButtonUrl : 'https://github.com/silverpack01';
+
+    document.getElementById('hero-name').textContent = heroName;
+    document.getElementById('hero-name').dataset.text = heroName;
+    document.getElementById('hero-role').textContent = heroRole;
+    typeHeroDescription(heroDescription);
+    document.getElementById('hero-panel-name').textContent = heroName;
+    document.getElementById('hero-panel-role').textContent = panelRole;
+
+    const projectsLink = document.getElementById('hero-projects-link');
+    projectsLink.textContent = projectsButtonLabel;
+    const isAbsoluteHttpUrl = projectsButtonUrl.startsWith('https://') || projectsButtonUrl.startsWith('http://');
+    const isRelativeUrl = !projectsButtonUrl.startsWith('/')
+        && !projectsButtonUrl.includes(':')
+        && !projectsButtonUrl.startsWith(String.fromCharCode(92));
+    try {
+        const parsedProjectsUrl = new URL(projectsButtonUrl, location.href);
+        projectsLink.href = (isAbsoluteHttpUrl || isRelativeUrl)
+            && (parsedProjectsUrl.protocol === 'https:' || parsedProjectsUrl.protocol === 'http:')
+            ? projectsButtonUrl
+            : 'projects.html';
+    } catch {
+        projectsLink.href = 'projects.html';
+    }
+
+    const githubLink = document.getElementById('hero-github-link');
+    githubLink.textContent = githubButtonLabel;
+    try {
+        githubLink.href = new URL(githubButtonUrl).protocol === 'https:'
+            ? githubButtonUrl
+            : 'https://github.com/silverpack01';
+    } catch {
+        githubLink.href = 'https://github.com/silverpack01';
+    }
+    document.querySelector('.hero-image img').alt = heroName;
+
+    const allSkills = Array.isArray(content.skills)
+        ? content.skills.filter(skill => typeof skill === 'string').map(skill => skill.trim()).filter(Boolean)
+        : [];
+    const pickedSkills = Array.isArray(content.homeSkills)
+        ? content.homeSkills.filter(skill => typeof skill === 'string').map(skill => skill.trim()).filter(Boolean)
+        : [];
+    const homeSkills = Array.isArray(content.homeSkills) ? pickedSkills : allSkills.slice(0, 10);
+    if (homeSkills.length) {
+        renderHomeSkillCircles(homeSkills);
+    } else if (Array.isArray(content.homeSkills)) {
+        const wrap = document.getElementById('home-skill-circles');
+        const moreBtn = document.getElementById('skill-more-btn');
+        if (wrap) wrap.replaceChildren(...(moreBtn ? [moreBtn] : []));
+    }
+}
+
 const tagMap = {
     AI:   { label: 'AI',   cls: '' },
     AUTO: { label: 'AUTO', cls: 'auto' },
@@ -467,31 +576,112 @@ const tagMap = {
 const fallback = 'https://images.pexels.com/photos/1181244/pexels-photo-1181244.jpeg?auto=compress&cs=tinysrgb&w=400';
 const catCounts = { AI: 0, AUTO: 0, SEC: 0, WEB: 0 };
 const MAX_PER_CAT = 4;
+const allProjects = [];
+let activeFilter = 'AI';
 
-function injectCard(p) {
-    if (p.showOnMain === false) return;
-    if ((catCounts[p.cat] || 0) >= MAX_PER_CAT) return;
-    catCounts[p.cat] = (catCounts[p.cat] || 0) + 1;
-    const grid = document.getElementById('grid-' + p.cat);
-    if (!grid) return;
+function createProjectCard(p) {
     const tag = tagMap[p.cat] || tagMap.AI;
     const box = document.createElement('div');
     box.className = 'service-box tilt-card';
     box.innerHTML =
         '<div class="card-glow"></div>' +
         '<div class="card-tag ' + tag.cls + '">' + tag.label + '</div>' +
-        '<img loading="lazy" decoding="async" width="400" height="155" src="' + (p.img || fallback) + '" alt="' + p.name + '" onerror="this.src=\\'' + fallback + '\\'">' +
-        '<h3>' + p.name + '</h3>' +
-        '<p>' + p.desc + '</p>' +
-        '<a href="' + (p.repo || '#') + '" target="_blank" rel="noopener" class="btn-secondary">REPO &rarr;</a>';
-    grid.appendChild(box);
-    if (typeof observeAndTilt === 'function') observeAndTilt(box);
+        '<img loading="lazy" decoding="async" width="400" height="155" alt="">' +
+        '<h3></h3>' +
+        '<p></p>' +
+        '<a target="_blank" rel="noopener" class="btn-secondary">REPO &rarr;</a>';
+    const img = box.querySelector('img');
+    img.src = p.img || fallback;
+    img.alt = p.name || 'Project';
+    img.addEventListener('error', () => { img.src = fallback; });
+    box.querySelector('h3').textContent = p.name || 'Untitled Project';
+    box.querySelector('p').textContent = p.desc || '';
+    const link = box.querySelector('a');
+    link.href = p.repo || '#';
+    return box;
+}
+
+function renderProjects() {
+    const grid = document.getElementById('project-grid');
+    if (!grid) return;
+    const list = activeFilter === 'ALL'
+        ? allProjects
+        : allProjects.filter(p => p.cat === activeFilter);
+
+    if (!list.length) {
+        const empty = document.createElement('div');
+        empty.className = 'project-empty';
+        empty.textContent = allProjects.length ? 'NO PROJECTS IN THIS CATEGORY' : 'NO PROJECTS FOUND';
+        grid.replaceChildren(empty);
+        return;
+    }
+
+    const cards = list.map(createProjectCard);
+    grid.replaceChildren(...cards);
+
+    cards.forEach((card, i) => {
+        card.style.opacity = '0';
+        card.style.transform = 'translateY(16px)';
+        setTimeout(() => {
+            card.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+            card.style.opacity = '1';
+            card.style.transform = 'translateY(0)';
+        }, i * 60);
+        setTimeout(() => { card.style.transition = ''; }, i * 60 + 520);
+        if (typeof observeAndTilt === 'function') observeAndTilt(card);
+    });
+}
+
+function setProjectFilter(filter) {
+    activeFilter = filter;
+    document.querySelectorAll('.project-nav-btn').forEach(btn => {
+        const on = btn.dataset.filter === filter;
+        btn.classList.toggle('active', on);
+        btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    renderProjects();
+}
+
+const projectNav = document.getElementById('project-nav');
+if (projectNav) {
+    projectNav.addEventListener('click', (event) => {
+        const btn = event.target.closest('.project-nav-btn');
+        if (!btn || btn.classList.contains('active')) return;
+        setProjectFilter(btn.dataset.filter);
+    });
+}
+
+try {
+    const homepage = await getDoc(doc(db, 'siteContent', 'homepage'));
+    if (homepage.exists()) {
+        applyHomepageContent(homepage.data());
+    } else {
+        typeHeroDescription(document.getElementById('hero-description').textContent);
+    }
+} catch (e) {
+    console.warn('Homepage content load failed:', e.message);
+    typeHeroDescription(document.getElementById('hero-description').textContent);
 }
 
 try {
     const snap = await getDocs(query(collection(db, 'projects'), orderBy('added', 'asc')));
-    snap.forEach(d => injectCard({ id: d.id, ...d.data() }));
+    snap.forEach(d => {
+        const p = { id: d.id, ...d.data() };
+        if (!p || p.showOnMain === false) return;
+        if (!tagMap[p.cat]) return;
+        if (catCounts[p.cat] >= MAX_PER_CAT) return;
+        catCounts[p.cat] += 1;
+        allProjects.push(p);
+    });
+    renderProjects();
 } catch (e) {
+    const grid = document.getElementById('project-grid');
+    if (grid) {
+        const empty = document.createElement('div');
+        empty.className = 'project-empty';
+        empty.textContent = 'PROJECTS UNAVAILABLE';
+        grid.replaceChildren(empty);
+    }
     console.warn('Firestore load failed:', e.message);
 }
     `;

@@ -32,7 +32,7 @@
         }
         .projects-hero p {
             font-family: var(--font-mono);
-            font-size: 13px;
+            font-size: 15px;
             color: var(--text-dim);
             letter-spacing: 1px;
         }
@@ -45,10 +45,11 @@
         }
         .filter-btn {
             font-family: var(--font-mono);
-            font-size: 11px;
-            letter-spacing: 2px;
-            padding: 8px 22px;
-            border: 1px solid var(--border);
+            font-size: 13px;
+            font-weight: 500;
+            letter-spacing: 1.4px;
+            padding: 9px 22px;
+            border: 1px solid rgba(147, 169, 216, 0.32);
             color: var(--text-dim);
             background: var(--bg-card);
             cursor: pointer;
@@ -73,9 +74,9 @@
         .project-count-bar {
             text-align: center;
             font-family: var(--font-mono);
-            font-size: 11px;
+            font-size: 13px;
             color: var(--text-dim);
-            letter-spacing: 2px;
+            letter-spacing: 1.4px;
             padding-bottom: 30px;
         }
         .project-count-bar span {
@@ -102,10 +103,11 @@
         .back-link {
             display: inline-block;
             font-family: var(--font-mono);
-            font-size: 12px;
-            letter-spacing: 2px;
+            font-size: 13px;
+            font-weight: 500;
+            letter-spacing: 1.4px;
             color: var(--text-dim);
-            border: 1px solid var(--border);
+            border: 1px solid rgba(147, 169, 216, 0.32);
             padding: 10px 24px;
             margin: 0 80px 40px;
             transition: all 0.3s ease;
@@ -120,8 +122,42 @@
             .projects-hero { padding: 40px 24px 20px; }
             .projects-hero h1 { font-size: 28px; }
             .filter-bar { padding: 16px 24px 30px; }
-            .all-projects-grid { padding: 0 24px 60px; grid-template-columns: 1fr; }
+            .all-projects-grid { padding: 0 24px 60px; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
             .back-link { margin: 0 24px 30px; }
+        }
+        @media (max-width: 520px) {
+            .projects-hero { padding: 30px 16px 16px; }
+            .projects-hero h1 { font-size: 22px; letter-spacing: 1.4px; }
+            .projects-hero p { font-size: 13px; letter-spacing: 0.4px; }
+            .filter-bar { padding: 14px 16px 24px; gap: 8px; }
+            .filter-btn { font-size: 11.5px; padding: 8px 14px; }
+            .all-projects-grid { padding: 0 16px 46px; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+            .project-count-bar { font-size: 11.5px; padding-bottom: 20px; }
+            .back-link { margin: 0 16px 26px; }
+        }
+        @media (max-width: 500px) {
+            .all-projects-grid .service-box { min-width: 0; padding: 10px; }
+            .all-projects-grid .service-box img { height: 96px; margin-bottom: 10px; }
+            .all-projects-grid .service-box h3 { font-size: 13px; line-height: 1.3; margin-bottom: 5px; }
+            .all-projects-grid .service-box p {
+                display: -webkit-box;
+                flex: 0 1 auto;
+                overflow: hidden;
+                -webkit-box-orient: vertical;
+                -webkit-line-clamp: 3;
+                line-height: 1.5;
+                font-size: 11.5px;
+                margin-bottom: 9px;
+            }
+            .all-projects-grid .btn-secondary { font-size: 10px; padding: 6px 9px; }
+            .all-projects-grid .card-tag { top: 9px; right: 9px; font-size: 8.5px; letter-spacing: 0.8px; padding: 2px 5px; }
+        }
+        @media (max-width: 380px) {
+            .all-projects-grid { gap: 8px; }
+            .all-projects-grid .service-box { padding: 8px; }
+            .all-projects-grid .service-box img { height: 84px; }
+            .all-projects-grid .service-box h3 { font-size: 13px; }
+            .all-projects-grid .service-box p { font-size: 11px; }
         }
     </style>
 </head>
@@ -137,6 +173,7 @@
     </a>
     <nav>
         <a href="index.html">HOME</a>
+        <a href="skills.html">SKILLS</a>
         <a href="projects.html" style="color:var(--neon-blue);border-color:rgba(77,138,255,0.3);text-shadow:0 0 10px rgba(77,138,255,0.6)">PROJECTS</a>
         <a href="index.html#contact">CONTACT</a>
     </nav>
